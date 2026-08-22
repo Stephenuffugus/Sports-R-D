@@ -1,0 +1,810 @@
+{
+  "date": "2026-03-27",
+  "generated_by": "SharpStack Scanner v2.0",
+  "total_parlays": 15,
+  "total_stake": 300,
+  "total_potential_payout": 1116.96,
+  "total_ev": 185.47,
+  "tier_distribution": {
+    "GRINDER": 6,
+    "BALANCED": 4,
+    "AGGRESSIVE": 2,
+    "UPSET": 3
+  },
+  "parlays": [
+    {
+      "id": "G1",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 3.2207,
+      "american_odds": 222,
+      "implied_prob": 0.3105,
+      "true_prob": 0.254,
+      "payout": 64.41,
+      "ev": 6.21
+    },
+    {
+      "id": "G2",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Houston Rockets",
+          "opponent": "Memphis Grizzlies",
+          "sport": "nba",
+          "odds": -847,
+          "tier": "anchor",
+          "confidence": 0.678
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 2.959,
+      "american_odds": 196,
+      "implied_prob": 0.3379,
+      "true_prob": 0.2764,
+      "payout": 59.18,
+      "ev": 6.76
+    },
+    {
+      "id": "G3",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Houston Rockets",
+          "opponent": "Memphis Grizzlies",
+          "sport": "nba",
+          "odds": -847,
+          "tier": "anchor",
+          "confidence": 0.678
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 2.8807,
+      "american_odds": 188,
+      "implied_prob": 0.3471,
+      "true_prob": 0.2844,
+      "payout": 57.61,
+      "ev": 6.94
+    },
+    {
+      "id": "G4",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Houston Rockets",
+          "opponent": "Memphis Grizzlies",
+          "sport": "nba",
+          "odds": -847,
+          "tier": "anchor",
+          "confidence": 0.678
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 2.9854,
+      "american_odds": 199,
+      "implied_prob": 0.335,
+      "true_prob": 0.2746,
+      "payout": 59.71,
+      "ev": 6.7
+    },
+    {
+      "id": "G5",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 2.6466,
+      "american_odds": 165,
+      "implied_prob": 0.3778,
+      "true_prob": 0.3211,
+      "payout": 52.93,
+      "ev": 7.56
+    },
+    {
+      "id": "G6",
+      "tier": "GRINDER",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        }
+      ],
+      "decimal_odds": 2.5765,
+      "american_odds": 158,
+      "implied_prob": 0.3881,
+      "true_prob": 0.3305,
+      "payout": 51.53,
+      "ev": 7.76
+    },
+    {
+      "id": "B1",
+      "tier": "BALANCED",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "opponent": "Miami Heat",
+          "sport": "nba",
+          "odds": -205,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 3.8334,
+      "american_odds": 283,
+      "implied_prob": 0.2609,
+      "true_prob": 0.2136,
+      "payout": 56.67,
+      "ev": 14.78
+    },
+    {
+      "id": "B2",
+      "tier": "BALANCED",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "sport": "nba",
+          "odds": -210,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 3.8034,
+      "american_odds": 280,
+      "implied_prob": 0.2629,
+      "true_prob": 0.2153,
+      "payout": 56.07,
+      "ev": 14.74
+    },
+    {
+      "id": "B3",
+      "tier": "BALANCED",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "opponent": "Miami Heat",
+          "sport": "nba",
+          "odds": -205,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 3.9376,
+      "american_odds": 294,
+      "implied_prob": 0.254,
+      "true_prob": 0.2076,
+      "payout": 58.75,
+      "ev": 14.92
+    },
+    {
+      "id": "B4",
+      "tier": "BALANCED",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "sport": "nba",
+          "odds": -210,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 3.9068,
+      "american_odds": 291,
+      "implied_prob": 0.256,
+      "true_prob": 0.2092,
+      "payout": 58.14,
+      "ev": 14.88
+    },
+    {
+      "id": "A1",
+      "tier": "AGGRESSIVE",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "sport": "nba",
+          "odds": -210,
+          "tier": "moderate",
+          "confidence": 0.572
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "opponent": "Miami Heat",
+          "sport": "nba",
+          "odds": -205,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 5.6588,
+      "american_odds": 466,
+      "implied_prob": 0.1767,
+      "true_prob": 0.1392,
+      "payout": 93.18,
+      "ev": 16.47
+    },
+    {
+      "id": "A2",
+      "tier": "AGGRESSIVE",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "Duke Blue Devils",
+          "opponent": "St. John's Red Storm",
+          "sport": "ncaab",
+          "odds": -285,
+          "tier": "juice",
+          "confidence": 0.66
+        },
+        {
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "sport": "nba",
+          "odds": -210,
+          "tier": "moderate",
+          "confidence": 0.572
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "opponent": "Miami Heat",
+          "sport": "nba",
+          "odds": -205,
+          "tier": "moderate",
+          "confidence": 0.572
+        }
+      ],
+      "decimal_odds": 5.8126,
+      "american_odds": 481,
+      "implied_prob": 0.172,
+      "true_prob": 0.1352,
+      "payout": 96.25,
+      "ev": 16.56
+    },
+    {
+      "id": "U1",
+      "tier": "UPSET",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "St. John's Red Storm",
+          "opponent": "Duke Blue Devils",
+          "sport": "ncaab",
+          "odds": 230,
+          "tier": "upset",
+          "confidence": 0.667
+        }
+      ],
+      "decimal_odds": 6.2941,
+      "american_odds": 529,
+      "implied_prob": 0.1589,
+      "true_prob": 0.1353,
+      "payout": 105.88,
+      "ev": 16.82
+    },
+    {
+      "id": "U2",
+      "tier": "UPSET",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "St. John's Red Storm",
+          "opponent": "Duke Blue Devils",
+          "sport": "ncaab",
+          "odds": 230,
+          "tier": "upset",
+          "confidence": 0.667
+        }
+      ],
+      "decimal_odds": 6.4652,
+      "american_odds": 547,
+      "implied_prob": 0.1547,
+      "true_prob": 0.1315,
+      "payout": 109.3,
+      "ev": 16.91
+    },
+    {
+      "id": "U3",
+      "tier": "UPSET",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan Wolverines",
+          "opponent": "Alabama Crimson Tide",
+          "sport": "ncaab",
+          "odds": -485,
+          "tier": "anchor",
+          "confidence": 0.768
+        },
+        {
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "sport": "nba",
+          "odds": -334,
+          "tier": "juice",
+          "confidence": 0.752
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "opponent": "Dallas Mavericks",
+          "sport": "nba",
+          "odds": -461,
+          "tier": "anchor",
+          "confidence": 0.708
+        },
+        {
+          "team": "LA Clippers",
+          "opponent": "Indiana Pacers",
+          "sport": "nba",
+          "odds": -400,
+          "tier": "anchor",
+          "confidence": 0.668
+        },
+        {
+          "team": "St. John's Red Storm",
+          "opponent": "Duke Blue Devils",
+          "sport": "ncaab",
+          "odds": 230,
+          "tier": "upset",
+          "confidence": 0.667
+        }
+      ],
+      "decimal_odds": 7.8676,
+      "american_odds": 687,
+      "implied_prob": 0.1271,
+      "true_prob": 0.104,
+      "payout": 137.35,
+      "ev": 17.46
+    }
+  ]
+}

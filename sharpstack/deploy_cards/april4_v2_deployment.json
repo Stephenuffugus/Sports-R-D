@@ -1,0 +1,392 @@
+{
+  "deployment": "April 4, 2026 — SharpStack v2.1 FINAL",
+  "generated_by": "SharpStack Scanner + Full Player/Injury/Form Analysis",
+  "platform": "bet365",
+  "accounts": "2 accounts, $180 bonus each, $360 total",
+  "version": "v2 — corrected after deep research",
+
+  "total_parlays": 16,
+  "stake_per_parlay": 20,
+  "total_stake": 320,
+  "reserve": 40,
+  "total_potential_payout_boosted": 1192.68,
+  "total_ev": 259.10,
+  "ev_conversion_rate": "81% — $259 expected real cash from $320 bonus",
+  "parlay_boost": "7.5% bet365 auto-applied on 4+ legs",
+
+  "tier_distribution": {
+    "GRINDER": 6,
+    "BALANCED": 4,
+    "AGGRESSIVE": 3,
+    "UPSET": 3
+  },
+
+  "validation": {
+    "all_pass": true,
+    "checks": {
+      "Uniqueness": true,
+      "Upset >= 15%": "3/16 = 19% — PASS",
+      "All legs >= 4": true,
+      "All legs <= 6": true,
+      "No dead weight (>-2000)": true,
+      "Max exposure <= 50%": true,
+      "Survivability >= 30%": "Min 50% — PASS",
+      "Portland rule (no team >50%)": true
+    }
+  },
+
+  "juice_pool": [
+    {
+      "id": "L",
+      "team": "LAFC",
+      "sport": "MLS",
+      "opponent": "Orlando City",
+      "odds": -334,
+      "decimal": 1.299,
+      "implied_prob": 0.770,
+      "tier": "anchor",
+      "time_et": "9:30 PM",
+      "exposure": "8/16 = 50%",
+      "analysis": "STRONGEST LEG. Zero goals conceded in MLS (record 450+ min shutout streak). 4-1-0, 4-0-0 H2H vs Orlando all-time. Orlando GK Guske SUSPENDED (red card). Son Heung-min with 7 assists. Only risk: CCL rotation (Cruz Azul Tue)."
+    },
+    {
+      "id": "M",
+      "team": "Inter Miami",
+      "sport": "MLS",
+      "opponent": "Austin FC",
+      "odds": -300,
+      "decimal": 1.333,
+      "implied_prob": 0.750,
+      "tier": "juice",
+      "time_et": "7:30 PM",
+      "exposure": "8/16 = 50%",
+      "analysis": "Historic Nu Stadium opener (26,700). Austin gutted by injuries: Vazquez (knee), Nelson (hamstring), Wolff (hernia), Pereira (hamstring) ALL OUT. Messi expected to feature. Electric atmosphere. 3-1-1 record."
+    },
+    {
+      "id": "D",
+      "team": "LA Dodgers",
+      "sport": "MLB",
+      "opponent": "Washington Nationals",
+      "odds": -270,
+      "decimal": 1.370,
+      "implied_prob": 0.730,
+      "tier": "juice",
+      "time_et": "4:05 PM",
+      "exposure": "8/16 = 50%",
+      "analysis": "Tyler Glasnow on the mound (0.83 WHIP, 26K spring training, sharp debut). 5-2 record. Massive talent gap vs Nationals/Irvin. VERIFY EXACT LINE ON BET365 — ranges -250 to -290 across books."
+    },
+    {
+      "id": "C",
+      "team": "Carolina Hurricanes",
+      "sport": "NHL",
+      "opponent": "NY Islanders",
+      "odds": -260,
+      "decimal": 1.385,
+      "implied_prob": 0.722,
+      "tier": "juice",
+      "time_et": "7:00 PM",
+      "exposure": "8/16 = 50%",
+      "analysis": "48-21-6, 27-10-2 at home (2nd best NHL). Islanders on BACK-TO-BACK after 4-1 loss to Philly, traveling to Raleigh on zero rest. 268 GF (3rd NHL) vs Islanders' 223 (20th). Most lopsided spot on the board."
+    },
+    {
+      "id": "B",
+      "team": "Bayern Munich",
+      "sport": "Bundesliga",
+      "opponent": "SC Freiburg",
+      "odds": -250,
+      "decimal": 1.400,
+      "implied_prob": 0.714,
+      "tier": "juice",
+      "time_et": "9:30 AM (IN PLAY)",
+      "exposure": "7/16 = 44%",
+      "analysis": "22-4-1, 9-pt league lead, 97 goals (best attack), won 44/53 all-time vs Freiburg, unbeaten in 12 (10W-2D). Crushed Atalanta 10-2 agg in CL. CHECK SCORE — may already be settled. If Bayern lost, use substitute."
+    },
+    {
+      "id": "P",
+      "team": "Pittsburgh Penguins",
+      "sport": "NHL",
+      "opponent": "Florida Panthers",
+      "odds": -205,
+      "decimal": 1.488,
+      "implied_prob": 0.672,
+      "tier": "moderate",
+      "time_et": "5:00 PM",
+      "exposure": "8/16 = 50%",
+      "analysis": "38-22-16 at home, playoff positioning. Panthers 37-35-3, effectively eliminated. Aaron Ekblad BROKEN FINGER (done for season), blue line decimated. Panthers playing out the string with depleted roster."
+    },
+    {
+      "id": "U",
+      "team": "Utah Mammoth",
+      "sport": "NHL",
+      "opponent": "Vancouver Canucks",
+      "odds": -205,
+      "decimal": 1.488,
+      "implied_prob": 0.672,
+      "tier": "moderate",
+      "time_et": "7:00 PM",
+      "exposure": "7/16 = 44%",
+      "analysis": "39-30-6, won 4 straight road games including 6-2 over Seattle. 5 consecutive wins vs Vancouver. Canucks are 22-45-8 — WORST in the NHL. Massive talent/motivation gap. Utah fighting for wild card."
+    },
+    {
+      "id": "T",
+      "team": "Tampa Bay Lightning",
+      "sport": "NHL",
+      "opponent": "Boston Bruins",
+      "odds": -175,
+      "decimal": 1.571,
+      "implied_prob": 0.636,
+      "tier": "borderline",
+      "time_et": "5:00 PM",
+      "exposure": "7/16 = 44%",
+      "analysis": "BELOW -200 THRESHOLD — justified by all-bonus context. 47-22-6, 24-13-1 at home. Kucherov 41G/124pts (MVP candidate). 3 straight wins vs Boston. Fighting for Atlantic crown vs Buffalo. Hagel (F) day-to-day but core intact."
+    }
+  ],
+
+  "upset_pool": [
+    {
+      "id": "ARI",
+      "team": "Arizona Wildcats",
+      "sport": "NCAAB Final Four",
+      "opponent": "Michigan Wolverines",
+      "odds": 102,
+      "decimal": 2.020,
+      "implied_prob": 0.495,
+      "criteria_met": 4,
+      "criteria": [
+        "Spread only 1.5 pts — near pick'em",
+        "36-2 record (better than Michigan 35-3)",
+        "KenPom #2 (+38.76) vs Michigan #1 (+39.02) — virtually identical",
+        "Michigan PG Cadeau had allergic reaction requiring ambulance April 1"
+      ],
+      "time_et": "8:49 PM",
+      "analysis": "Best upset value on the board. Koa Peat is a generational freshman (17.5/6.8 on 54.2% in tourney). Burries shooting 68.4% from 3 in tournament. Bradley is the most trusted late-game PG. Public money (56%) already backing Arizona. Cadeau health is a real wildcard even if cleared."
+    },
+    {
+      "id": "CGY",
+      "team": "Calgary Flames",
+      "sport": "NHL",
+      "opponent": "Anaheim Ducks",
+      "odds": 130,
+      "decimal": 2.300,
+      "implied_prob": 0.435,
+      "criteria_met": 4,
+      "criteria": [
+        "Anaheim on BACK-TO-BACK after 6-2 loss to St. Louis",
+        "Ducks lost 4 straight games",
+        "Captain Gudas (D) day-to-day/doubtful",
+        "Gauthier (F) day-to-day unlikely to play + Mintyukov (D) day-to-day"
+      ],
+      "time_et": "10:00 PM",
+      "analysis": "#1 UPSET SPOT per research. Despite Anaheim's 41-30-5 record and 3-0 season series, they are limping badly — B2B fatigue + 3 key injuries + 4-game losing streak averaging 2.8 GF/4.8 GA. Classic letdown spot."
+    },
+    {
+      "id": "FLA",
+      "team": "Florida Panthers",
+      "sport": "NHL",
+      "opponent": "Pittsburgh Penguins",
+      "odds": 170,
+      "decimal": 2.700,
+      "implied_prob": 0.370,
+      "criteria_met": 2,
+      "criteria": [
+        "Former Stanley Cup champions — playoff pedigree",
+        "DIRECT HEDGE against Pittsburgh -205 exposure in 8 parlays"
+      ],
+      "time_et": "5:00 PM",
+      "analysis": "STRUCTURAL HEDGE. If Pittsburgh loses (to Florida), U16 cashes ~$142 covering PIT exposure losses. Kulikov and Schwindt may return this weekend. Even eliminated teams with Cup DNA can steal games."
+    }
+  ],
+
+  "parlays": [
+    {
+      "id": "G1", "tier": "GRINDER", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205}
+      ],
+      "decimal_odds": 3.569, "american_odds": "+257", "payout_boosted": 55.23, "prob": 0.280, "ev": 15.46
+    },
+    {
+      "id": "G2", "tier": "GRINDER", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205}
+      ],
+      "decimal_odds": 3.531, "american_odds": "+253", "payout_boosted": 54.42, "prob": 0.284, "ev": 15.46
+    },
+    {
+      "id": "G3", "tier": "GRINDER", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250}
+      ],
+      "decimal_odds": 3.451, "american_odds": "+245", "payout_boosted": 52.70, "prob": 0.290, "ev": 15.28
+    },
+    {
+      "id": "G4", "tier": "GRINDER", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 3.973, "american_odds": "+299", "payout_boosted": 63.92, "prob": 0.251, "ev": 16.04
+    },
+    {
+      "id": "G5", "tier": "GRINDER", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 3.808, "american_odds": "+290", "payout_boosted": 60.37, "prob": 0.262, "ev": 15.82
+    },
+    {
+      "id": "G6", "tier": "GRINDER", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205}
+      ],
+      "decimal_odds": 3.940, "american_odds": "+297", "payout_boosted": 63.21, "prob": 0.254, "ev": 16.06
+    },
+    {
+      "id": "B1", "tier": "BALANCED", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250}
+      ],
+      "decimal_odds": 3.846, "american_odds": "+285", "payout_boosted": 61.19, "prob": 0.260, "ev": 15.91
+    },
+    {
+      "id": "B2", "tier": "BALANCED", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 4.533, "american_odds": "+353", "payout_boosted": 75.96, "prob": 0.220, "ev": 16.71
+    },
+    {
+      "id": "B3", "tier": "BALANCED", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 4.766, "american_odds": "+378", "payout_boosted": 80.97, "prob": 0.210, "ev": 17.00
+    },
+    {
+      "id": "B4", "tier": "BALANCED", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205}
+      ],
+      "decimal_odds": 4.132, "american_odds": "+313", "payout_boosted": 67.34, "prob": 0.242, "ev": 16.30
+    },
+    {
+      "id": "A1", "tier": "AGGRESSIVE", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 4.207, "american_odds": "+320", "payout_boosted": 68.95, "prob": 0.238, "ev": 16.41
+    },
+    {
+      "id": "A2", "tier": "AGGRESSIVE", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175}
+      ],
+      "decimal_odds": 4.270, "american_odds": "+327", "payout_boosted": 70.31, "prob": 0.234, "ev": 16.45
+    },
+    {
+      "id": "A3", "tier": "AGGRESSIVE", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205}
+      ],
+      "decimal_odds": 3.707, "american_odds": "+270", "payout_boosted": 58.20, "prob": 0.270, "ev": 15.71
+    },
+    {
+      "id": "U14", "tier": "UPSET", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205},
+        {"team": "Tampa Bay Lightning", "sport": "NHL", "odds": -175},
+        {"team": "Arizona Wildcats", "sport": "NCAAB", "odds": 102, "tier": "upset"}
+      ],
+      "decimal_odds": 6.539, "american_odds": "+554", "payout_boosted": 119.09, "prob": 0.153, "ev": 18.22
+    },
+    {
+      "id": "U15", "tier": "UPSET", "account": "account_1", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LAFC", "sport": "MLS", "odds": -334},
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250},
+        {"team": "Calgary Flames", "sport": "NHL", "odds": 130, "tier": "upset"}
+      ],
+      "decimal_odds": 5.576, "american_odds": "+457", "payout_boosted": 98.38, "prob": 0.179, "ev": 17.61
+    },
+    {
+      "id": "U16", "tier": "UPSET", "account": "account_2", "stake": 20, "is_bonus_bet": true,
+      "legs": [
+        {"team": "LA Dodgers", "sport": "MLB", "odds": -270},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260},
+        {"team": "Florida Panthers", "sport": "NHL", "odds": 170, "tier": "upset"}
+      ],
+      "decimal_odds": 7.625, "american_odds": "+662", "payout_boosted": 142.44, "prob": 0.131, "ev": 18.66
+    }
+  ],
+
+  "exposure_report": {
+    "LAFC": {"count": 8, "pct": 0.50, "status": "PASS"},
+    "Inter Miami": {"count": 8, "pct": 0.50, "status": "PASS"},
+    "LA Dodgers": {"count": 8, "pct": 0.50, "status": "PASS"},
+    "Carolina Hurricanes": {"count": 8, "pct": 0.50, "status": "PASS"},
+    "Bayern Munich": {"count": 7, "pct": 0.44, "status": "PASS"},
+    "Pittsburgh Penguins": {"count": 8, "pct": 0.50, "status": "PASS"},
+    "Utah Mammoth": {"count": 7, "pct": 0.44, "status": "PASS"},
+    "Tampa Bay Lightning": {"count": 7, "pct": 0.44, "status": "PASS"},
+    "Arizona Wildcats": {"count": 1, "pct": 0.06, "status": "PASS"},
+    "Calgary Flames": {"count": 1, "pct": 0.06, "status": "PASS"},
+    "Florida Panthers": {"count": 1, "pct": 0.06, "status": "PASS"}
+  },
+
+  "survivability_report": {
+    "if_LAFC_loses": "8/16 survive = 50% PASS",
+    "if_Inter_Miami_loses": "8/16 survive = 50% PASS",
+    "if_Dodgers_loses": "8/16 survive = 50% PASS",
+    "if_Carolina_loses": "8/16 survive = 50% PASS",
+    "if_Bayern_loses": "9/16 survive = 56% PASS",
+    "if_Pittsburgh_loses": "8/16 survive = 50% PASS",
+    "if_Utah_loses": "9/16 survive = 56% PASS",
+    "if_Tampa_loses": "9/16 survive = 56% PASS"
+  },
+
+  "substitute_legs": {
+    "if_Bayern_lost": "Replace Bayern -250 with Detroit Red Wings -135 (NHL, motivated for wild card vs eliminated Rangers). Accept thinner line since all-bonus.",
+    "if_Dodgers_line_different": "Verify on bet365. If thinner than -200, replace with Nashville Predators at San Jose (underdog side) or skip and reduce to 14 parlays."
+  }
+}

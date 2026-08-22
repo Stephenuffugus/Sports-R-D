@@ -1,0 +1,765 @@
+{
+  "deployment": "March 27, 2026 \u2014 SharpStack v2.0",
+  "generated_by": "SharpStack Scanner + Manual Verification",
+  "total_parlays": 15,
+  "stake_per_parlay": 20,
+  "total_stake": 300,
+  "total_potential_payout": 931.61,
+  "total_ev": 179.98,
+  "tier_distribution": {
+    "GRINDER": 6,
+    "BALANCED": 4,
+    "AGGRESSIVE": 2,
+    "UPSET": 3
+  },
+  "validation": {
+    "all_pass": true,
+    "violations": [],
+    "checks": {
+      "Uniqueness": true,
+      "Upset >= 15%": true,
+      "All legs >= 4": true,
+      "All legs <= 6": true,
+      "No dead weight": true,
+      "No below -200 fav": true,
+      "Exposure limits": true,
+      "No excluded teams": true
+    }
+  },
+  "juice_pool": [
+    {
+      "team": "Michigan",
+      "sport": "NCAAB",
+      "odds": -485,
+      "tier": "anchor",
+      "max_exposure": 0.8,
+      "confidence": 0.77,
+      "true_prob": 0.796
+    },
+    {
+      "team": "Portland Trail Blazers",
+      "sport": "NBA",
+      "odds": -461,
+      "tier": "anchor",
+      "max_exposure": 0.8,
+      "confidence": 0.71,
+      "true_prob": 0.791
+    },
+    {
+      "team": "LA Clippers",
+      "sport": "NBA",
+      "odds": -400,
+      "tier": "anchor",
+      "max_exposure": 0.8,
+      "confidence": 0.67,
+      "true_prob": 0.768
+    },
+    {
+      "team": "Toronto Raptors",
+      "sport": "NBA",
+      "odds": -334,
+      "tier": "juice",
+      "max_exposure": 0.8,
+      "confidence": 0.75,
+      "true_prob": 0.74
+    },
+    {
+      "team": "Duke",
+      "sport": "NCAAB",
+      "odds": -285,
+      "tier": "juice",
+      "max_exposure": 0.6,
+      "confidence": 0.66,
+      "true_prob": 0.71
+    },
+    {
+      "team": "Boston Celtics",
+      "sport": "NBA",
+      "odds": -210,
+      "tier": "moderate",
+      "max_exposure": 0.4,
+      "confidence": 0.57,
+      "true_prob": 0.651
+    },
+    {
+      "team": "Cleveland Cavaliers",
+      "sport": "NBA",
+      "odds": -205,
+      "tier": "moderate",
+      "max_exposure": 0.4,
+      "confidence": 0.57,
+      "true_prob": 0.646
+    }
+  ],
+  "upset_pool": [
+    {
+      "team": "St. John's",
+      "sport": "NCAAB",
+      "odds": 230,
+      "criteria_met": 4
+    },
+    {
+      "team": "Michigan State",
+      "sport": "NCAAB",
+      "odds": 105,
+      "criteria_met": 2
+    },
+    {
+      "team": "Atlanta Hawks",
+      "sport": "NBA",
+      "odds": 176,
+      "criteria_met": 2
+    },
+    {
+      "team": "Miami Heat",
+      "sport": "NBA",
+      "odds": 172,
+      "criteria_met": 2
+    }
+  ],
+  "excluded": [
+    {
+      "team": "Oklahoma City Thunder",
+      "odds": -2500,
+      "reason": "Dead weight"
+    },
+    {
+      "team": "Denver Nuggets",
+      "odds": -2222,
+      "reason": "Dead weight"
+    },
+    {
+      "team": "Golden State Warriors",
+      "odds": -952,
+      "reason": "Dead weight + Curry OUT"
+    },
+    {
+      "team": "Los Angeles Lakers",
+      "odds": -1786,
+      "reason": "Dead weight"
+    },
+    {
+      "team": "Houston Rockets",
+      "odds": -847,
+      "reason": "Borderline dead weight, only 1.118x mult"
+    },
+    {
+      "team": "UConn Huskies",
+      "odds": -125,
+      "reason": "Below -200 threshold"
+    },
+    {
+      "team": "Iowa State Cyclones",
+      "odds": -185,
+      "reason": "Below -200 threshold"
+    }
+  ],
+  "parlays": [
+    {
+      "id": "G1",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        }
+      ],
+      "decimal_odds": 2.3841,
+      "american_odds": 138,
+      "implied_prob": 0.4194,
+      "payout": 47.68,
+      "ev": 8.39
+    },
+    {
+      "id": "G2",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        }
+      ],
+      "decimal_odds": 2.6466,
+      "american_odds": 165,
+      "implied_prob": 0.3778,
+      "payout": 52.93,
+      "ev": 7.56
+    },
+    {
+      "id": "G3",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        }
+      ],
+      "decimal_odds": 2.4786,
+      "american_odds": 148,
+      "implied_prob": 0.4035,
+      "payout": 49.57,
+      "ev": 8.07
+    },
+    {
+      "id": "G4",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        }
+      ],
+      "decimal_odds": 2.6701,
+      "american_odds": 167,
+      "implied_prob": 0.3745,
+      "payout": 53.4,
+      "ev": 7.49
+    },
+    {
+      "id": "G5",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "sport": "NBA",
+          "odds": -205,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 2.9501,
+      "american_odds": 195,
+      "implied_prob": 0.339,
+      "payout": 59.0,
+      "ev": 6.78
+    },
+    {
+      "id": "G6",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        }
+      ],
+      "decimal_odds": 3.2207,
+      "american_odds": 222,
+      "implied_prob": 0.3105,
+      "payout": 64.41,
+      "ev": 6.21
+    },
+    {
+      "id": "B1",
+      "tier": "BALANCED",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Boston Celtics",
+          "sport": "NBA",
+          "odds": -210,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 3.5194,
+      "american_odds": 252,
+      "implied_prob": 0.2841,
+      "payout": 50.39,
+      "ev": 14.32
+    },
+    {
+      "id": "B2",
+      "tier": "BALANCED",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "sport": "NBA",
+          "odds": -205,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 3.9376,
+      "american_odds": 294,
+      "implied_prob": 0.254,
+      "payout": 58.75,
+      "ev": 14.92
+    },
+    {
+      "id": "B3",
+      "tier": "BALANCED",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        },
+        {
+          "team": "Boston Celtics",
+          "sport": "NBA",
+          "odds": -210,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 3.1533,
+      "american_odds": 215,
+      "implied_prob": 0.3171,
+      "payout": 43.07,
+      "ev": 13.66
+    },
+    {
+      "id": "B4",
+      "tier": "BALANCED",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "sport": "NBA",
+          "odds": -205,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 2.7298,
+      "american_odds": 173,
+      "implied_prob": 0.3663,
+      "payout": 34.6,
+      "ev": 12.67
+    },
+    {
+      "id": "A1",
+      "tier": "AGGRESSIVE",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Duke",
+          "sport": "NCAAB",
+          "odds": -285,
+          "tier": "juice"
+        },
+        {
+          "team": "Boston Celtics",
+          "sport": "NBA",
+          "odds": -210,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 4.7543,
+      "american_odds": 375,
+      "implied_prob": 0.2103,
+      "payout": 75.09,
+      "ev": 15.79
+    },
+    {
+      "id": "A2",
+      "tier": "AGGRESSIVE",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Boston Celtics",
+          "sport": "NBA",
+          "odds": -210,
+          "tier": "moderate"
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "sport": "NBA",
+          "odds": -205,
+          "tier": "moderate"
+        }
+      ],
+      "decimal_odds": 4.3028,
+      "american_odds": 330,
+      "implied_prob": 0.2324,
+      "payout": 66.06,
+      "ev": 15.35
+    },
+    {
+      "id": "U1",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "St. John's",
+          "sport": "NCAAB",
+          "odds": 230,
+          "tier": "upset"
+        },
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        }
+      ],
+      "decimal_odds": 6.2941,
+      "american_odds": 529,
+      "implied_prob": 0.1589,
+      "payout": 105.88,
+      "ev": 16.82
+    },
+    {
+      "id": "U2",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "Michigan State",
+          "sport": "NCAAB",
+          "odds": 105,
+          "tier": "upset"
+        },
+        {
+          "team": "Michigan",
+          "sport": "NCAAB",
+          "odds": -485,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        }
+      ],
+      "decimal_odds": 4.0163,
+      "american_odds": 302,
+      "implied_prob": 0.249,
+      "payout": 60.33,
+      "ev": 15.02
+    },
+    {
+      "id": "U3",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {
+          "team": "St. John's",
+          "sport": "NCAAB",
+          "odds": 230,
+          "tier": "upset"
+        },
+        {
+          "team": "Portland Trail Blazers",
+          "sport": "NBA",
+          "odds": -461,
+          "tier": "anchor"
+        },
+        {
+          "team": "LA Clippers",
+          "sport": "NBA",
+          "odds": -400,
+          "tier": "anchor"
+        },
+        {
+          "team": "Toronto Raptors",
+          "sport": "NBA",
+          "odds": -334,
+          "tier": "juice"
+        }
+      ],
+      "decimal_odds": 6.5227,
+      "american_odds": 552,
+      "implied_prob": 0.1533,
+      "payout": 110.45,
+      "ev": 16.93
+    }
+  ]
+}

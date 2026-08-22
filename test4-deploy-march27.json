@@ -1,0 +1,240 @@
+{
+  "deployment": "Test 4 — March 27, 2026",
+  "total_parlays": 15,
+  "stake_per_parlay": 20,
+  "total_stake": 300,
+  "juice_pool": [
+    { "team": "Michigan", "sport": "NCAAB", "odds": -500, "tier": "anchor", "max_exposure": 0.80 },
+    { "team": "Portland Trail Blazers", "sport": "NBA", "odds": -500, "tier": "anchor", "max_exposure": 0.80 },
+    { "team": "LA Clippers", "sport": "NBA", "odds": -400, "tier": "anchor", "max_exposure": 0.80 },
+    { "team": "Toronto Raptors", "sport": "NBA", "odds": -340, "tier": "juice", "max_exposure": 0.80 },
+    { "team": "Panathinaikos", "sport": "EURO", "odds": -527, "tier": "juice", "max_exposure": 0.80 },
+    { "team": "Fenerbahce", "sport": "EURO", "odds": -240, "tier": "juice", "max_exposure": 0.40 },
+    { "team": "Houston Rockets", "sport": "NBA", "odds": -800, "tier": "flagged", "max_exposure": 0.50 },
+    { "team": "Duke", "sport": "NCAAB", "odds": -280, "tier": "tier2", "max_exposure": 0.40 }
+  ],
+  "upset_pool": [
+    { "team": "Michigan State", "sport": "NCAAB", "odds": 110, "criteria_met": 4 },
+    { "team": "St. Johns", "sport": "NCAAB", "odds": 230, "criteria_met": 3 }
+  ],
+  "excluded": [
+    { "team": "UConn", "odds": -130, "reason": "Below -200 threshold" },
+    { "team": "Iowa State", "odds": -185, "reason": "Below -200 threshold" },
+    { "team": "OKC Thunder", "odds": -2400, "reason": "Dead weight" },
+    { "team": "Denver Nuggets", "odds": -2200, "reason": "Dead weight" },
+    { "team": "LA Lakers", "odds": -1200, "reason": "Dead weight" },
+    { "team": "GS Warriors", "odds": -1000, "reason": "Dead weight + Curry status" },
+    { "team": "NY Rangers", "odds": -170, "reason": "Below -200 / NHL coin flip" },
+    { "team": "Buffalo Sabres", "odds": -150, "reason": "Below -200 / NHL coin flip" }
+  ],
+  "parlays": [
+    {
+      "id": "U1",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan State", "odds": 110 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 }
+      ]
+    },
+    {
+      "id": "U2",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan State", "odds": 110 },
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "U3",
+      "tier": "UPSET",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "St. Johns", "odds": 230 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 }
+      ]
+    },
+    {
+      "id": "G1",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "G2",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Houston Rockets", "odds": -800 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "G3",
+      "tier": "GRINDER",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Panathinaikos", "odds": -527 },
+        { "team": "Fenerbahce", "odds": -240 }
+      ]
+    },
+    {
+      "id": "G4",
+      "tier": "GRINDER",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Panathinaikos", "odds": -527 },
+        { "team": "Fenerbahce", "odds": -240 }
+      ]
+    },
+    {
+      "id": "G5",
+      "tier": "GRINDER",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Houston Rockets", "odds": -800 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "G6",
+      "tier": "GRINDER",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Houston Rockets", "odds": -800 },
+        { "team": "Fenerbahce", "odds": -240 }
+      ]
+    },
+    {
+      "id": "B1",
+      "tier": "BALANCED",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Duke", "odds": -280 },
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "B2",
+      "tier": "BALANCED",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Duke", "odds": -280 },
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Panathinaikos", "odds": -527 },
+        { "team": "Fenerbahce", "odds": -240 }
+      ]
+    },
+    {
+      "id": "B3",
+      "tier": "BALANCED",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Duke", "odds": -280 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 }
+      ]
+    },
+    {
+      "id": "B4",
+      "tier": "BALANCED",
+      "account": "jesse_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Duke", "odds": -280 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Houston Rockets", "odds": -800 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "A1",
+      "tier": "AGGRESSIVE",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Duke", "odds": -280 },
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Panathinaikos", "odds": -527 }
+      ]
+    },
+    {
+      "id": "A2",
+      "tier": "AGGRESSIVE",
+      "account": "new_app_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        { "team": "Michigan", "odds": -500 },
+        { "team": "Portland Trail Blazers", "odds": -500 },
+        { "team": "LA Clippers", "odds": -400 },
+        { "team": "Toronto Raptors", "odds": -340 },
+        { "team": "Fenerbahce", "odds": -240 },
+        { "team": "Boston Celtics", "odds": -205 }
+      ]
+    }
+  ]
+}

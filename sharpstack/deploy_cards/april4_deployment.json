@@ -1,0 +1,378 @@
+{
+  "deployment": "April 4, 2026 — SharpStack v2.1",
+  "generated_by": "SharpStack Scanner + Live Odds Research",
+  "platform": "bet365",
+  "notes": [
+    "THINNER JUICE DAY than March Madness — no deep -400/-500 anchors",
+    "Bayern/Leverkusen IN FIRST HALF — live bet or substitute",
+    "NCAAB Final Four = pick'em (not juice material, used as upset legs)",
+    "NBA lines too thin today (-130 to -140 range)",
+    "Cross-sport independence across NHL + MLS + Bundesliga + NCAAB = mathematical edge",
+    "Bet365 7.5% parlay boost applies to all 4+ leg parlays"
+  ],
+
+  "total_parlays": 10,
+  "stake_per_parlay": 20,
+  "total_stake": 200,
+  "total_potential_payout_base": 875.74,
+  "total_potential_payout_boosted": 941.42,
+  "total_ev": 115.85,
+  "parlay_boost": "7.5% (bet365 auto-applied on 4+ legs)",
+
+  "tier_distribution": {
+    "GRINDER": 4,
+    "BALANCED": 3,
+    "AGGRESSIVE": 1,
+    "UPSET": 2
+  },
+
+  "validation": {
+    "all_pass": true,
+    "violations": [],
+    "checks": {
+      "Uniqueness": true,
+      "Upset >= 15%": true,
+      "All legs >= 4": true,
+      "All legs <= 6": true,
+      "No dead weight": true,
+      "Max exposure <= 50%": true,
+      "Survivability >= 30%": true
+    }
+  },
+
+  "juice_pool": [
+    {
+      "team": "Inter Miami",
+      "sport": "MLS",
+      "opponent": "Austin FC",
+      "odds": -300,
+      "decimal": 1.333,
+      "implied_prob": 0.750,
+      "tier": "juice",
+      "time_et": "7:30 PM",
+      "rationale": "Home opener at Freedom Park, 3-1-1, Austin 1-2-2 away"
+    },
+    {
+      "team": "Carolina Hurricanes",
+      "sport": "NHL",
+      "opponent": "NY Islanders",
+      "odds": -260,
+      "decimal": 1.385,
+      "implied_prob": 0.722,
+      "tier": "juice",
+      "time_et": "7:00 PM",
+      "rationale": "48-21-6 at home vs 42-30-5 Islanders, dominant home record"
+    },
+    {
+      "team": "Bayern Munich",
+      "sport": "Bundesliga",
+      "opponent": "SC Freiburg",
+      "odds": -250,
+      "decimal": 1.400,
+      "implied_prob": 0.714,
+      "tier": "juice",
+      "time_et": "9:30 AM (IN PLAY)",
+      "rationale": "22-4-1 league leaders at 10-7-10 Freiburg, -250 on DK/-260 bet365"
+    },
+    {
+      "team": "LAFC",
+      "sport": "MLS",
+      "opponent": "Orlando City",
+      "odds": -250,
+      "decimal": 1.400,
+      "implied_prob": 0.714,
+      "tier": "juice",
+      "time_et": "9:30 PM",
+      "rationale": "4-1-0, ZERO goals conceded in MLS play (record streak), home"
+    },
+    {
+      "team": "Pittsburgh Penguins",
+      "sport": "NHL",
+      "opponent": "Florida Panthers",
+      "odds": -205,
+      "decimal": 1.488,
+      "implied_prob": 0.672,
+      "tier": "moderate",
+      "time_et": "5:00 PM",
+      "rationale": "38-22-16 home vs 37-35-3 Panthers, solid home edge"
+    },
+    {
+      "team": "Utah Mammoth",
+      "sport": "NHL",
+      "opponent": "Vancouver Canucks",
+      "odds": -205,
+      "decimal": 1.488,
+      "implied_prob": 0.672,
+      "tier": "moderate",
+      "time_et": "7:00 PM",
+      "rationale": "39-30-6 vs worst team in West 22-45-8, massive talent gap"
+    },
+    {
+      "team": "LA Kings",
+      "sport": "NHL",
+      "opponent": "Toronto Maple Leafs",
+      "odds": -198,
+      "decimal": 1.505,
+      "implied_prob": 0.664,
+      "tier": "borderline",
+      "time_et": "7:00 PM",
+      "rationale": "Home fav vs struggling 32-31-13 Leafs, may be -200 on bet365"
+    },
+    {
+      "team": "Bayer Leverkusen",
+      "sport": "Bundesliga",
+      "opponent": "VfL Wolfsburg",
+      "odds": -220,
+      "decimal": 1.455,
+      "implied_prob": 0.688,
+      "tier": "moderate",
+      "time_et": "9:30 AM (IN PLAY)",
+      "rationale": "13-7-7 home vs 5-6-16 Wolfsburg at bottom of table"
+    }
+  ],
+
+  "upset_pool": [
+    {
+      "team": "Arizona Wildcats",
+      "sport": "NCAAB Final Four",
+      "opponent": "Michigan Wolverines",
+      "odds": 102,
+      "decimal": 2.020,
+      "implied_prob": 0.495,
+      "criteria_met": 3,
+      "criteria": ["Spread only 1.5 pts", "36-2 record (better than Michigan 35-3)", "Home region advantage in Indianapolis"],
+      "time_et": "8:49 PM",
+      "rationale": "Near pick'em, Arizona 36-2 has argument as best team in country"
+    },
+    {
+      "team": "Florida Panthers",
+      "sport": "NHL",
+      "opponent": "Pittsburgh Penguins",
+      "odds": 170,
+      "decimal": 2.700,
+      "implied_prob": 0.370,
+      "criteria_met": 2,
+      "criteria": ["Former Cup champions with playoff pedigree", "Direct hedge against Pittsburgh -205 exposure"],
+      "time_et": "5:00 PM",
+      "rationale": "DIRECT HEDGE — if Pittsburgh loses, this upset parlay pays"
+    }
+  ],
+
+  "parlays": [
+    {
+      "id": "G1",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300, "tier": "juice"},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260, "tier": "juice"},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205, "tier": "moderate"}
+      ],
+      "decimal_odds": 4.088,
+      "american_odds": 309,
+      "implied_prob": 0.245,
+      "payout": 81.76,
+      "payout_boosted": 87.89,
+      "ev": 4.93
+    },
+    {
+      "id": "G2",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250, "tier": "juice"},
+        {"team": "LAFC", "sport": "MLS", "odds": -250, "tier": "juice"},
+        {"team": "LA Kings", "sport": "NHL", "odds": -198, "tier": "borderline"},
+        {"team": "Bayer Leverkusen", "sport": "Bundesliga", "odds": -220, "tier": "moderate"}
+      ],
+      "decimal_odds": 4.278,
+      "american_odds": 328,
+      "implied_prob": 0.234,
+      "payout": 85.56,
+      "payout_boosted": 91.98,
+      "ev": 4.70
+    },
+    {
+      "id": "G3",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300, "tier": "juice"},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250, "tier": "juice"},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LAFC", "sport": "MLS", "odds": -250, "tier": "juice"}
+      ],
+      "decimal_odds": 3.889,
+      "american_odds": 289,
+      "implied_prob": 0.257,
+      "payout": 77.78,
+      "payout_boosted": 83.61,
+      "ev": 5.13
+    },
+    {
+      "id": "G4",
+      "tier": "GRINDER",
+      "account": "bet365_cash",
+      "stake": 20,
+      "is_bonus_bet": false,
+      "legs": [
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260, "tier": "juice"},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LA Kings", "sport": "NHL", "odds": -198, "tier": "borderline"},
+        {"team": "Bayer Leverkusen", "sport": "Bundesliga", "odds": -220, "tier": "moderate"}
+      ],
+      "decimal_odds": 4.498,
+      "american_odds": 350,
+      "implied_prob": 0.223,
+      "payout": 89.96,
+      "payout_boosted": 96.71,
+      "ev": 4.52
+    },
+    {
+      "id": "B1",
+      "tier": "BALANCED",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300, "tier": "juice"},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LAFC", "sport": "MLS", "odds": -250, "tier": "juice"},
+        {"team": "Bayer Leverkusen", "sport": "Bundesliga", "odds": -220, "tier": "moderate"}
+      ],
+      "decimal_odds": 4.040,
+      "american_odds": 304,
+      "implied_prob": 0.248,
+      "payout": 60.80,
+      "payout_boosted": 65.36,
+      "ev": 15.08
+    },
+    {
+      "id": "B2",
+      "tier": "BALANCED",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LA Kings", "sport": "NHL", "odds": -198, "tier": "borderline"},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250, "tier": "juice"},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260, "tier": "juice"}
+      ],
+      "decimal_odds": 4.328,
+      "american_odds": 333,
+      "implied_prob": 0.231,
+      "payout": 66.56,
+      "payout_boosted": 71.55,
+      "ev": 15.37
+    },
+    {
+      "id": "B3",
+      "tier": "BALANCED",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Inter Miami", "sport": "MLS", "odds": -300, "tier": "juice"},
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260, "tier": "juice"},
+        {"team": "LAFC", "sport": "MLS", "odds": -250, "tier": "juice"},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205, "tier": "moderate"}
+      ],
+      "decimal_odds": 3.846,
+      "american_odds": 285,
+      "implied_prob": 0.260,
+      "payout": 56.92,
+      "payout_boosted": 61.19,
+      "ev": 14.80
+    },
+    {
+      "id": "A1",
+      "tier": "AGGRESSIVE",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250, "tier": "juice"},
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LA Kings", "sport": "NHL", "odds": -198, "tier": "borderline"},
+        {"team": "Bayer Leverkusen", "sport": "Bundesliga", "odds": -220, "tier": "moderate"},
+        {"team": "Pittsburgh Penguins", "sport": "NHL", "odds": -205, "tier": "moderate"}
+      ],
+      "decimal_odds": 6.766,
+      "american_odds": 577,
+      "implied_prob": 0.148,
+      "payout": 115.32,
+      "payout_boosted": 123.97,
+      "ev": 17.07
+    },
+    {
+      "id": "U1",
+      "tier": "UPSET",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Utah Mammoth", "sport": "NHL", "odds": -205, "tier": "moderate"},
+        {"team": "LAFC", "sport": "MLS", "odds": -250, "tier": "juice"},
+        {"team": "Bayern Munich", "sport": "Bundesliga", "odds": -250, "tier": "juice"},
+        {"team": "Arizona Wildcats", "sport": "NCAAB", "odds": 102, "tier": "upset"}
+      ],
+      "decimal_odds": 5.892,
+      "american_odds": 489,
+      "implied_prob": 0.170,
+      "payout": 97.84,
+      "payout_boosted": 105.18,
+      "ev": 16.63
+    },
+    {
+      "id": "U2",
+      "tier": "UPSET",
+      "account": "bet365_bonus",
+      "stake": 20,
+      "is_bonus_bet": true,
+      "legs": [
+        {"team": "Carolina Hurricanes", "sport": "NHL", "odds": -260, "tier": "juice"},
+        {"team": "LA Kings", "sport": "NHL", "odds": -198, "tier": "borderline"},
+        {"team": "Bayer Leverkusen", "sport": "Bundesliga", "odds": -220, "tier": "moderate"},
+        {"team": "Florida Panthers", "sport": "NHL", "odds": 170, "tier": "upset"}
+      ],
+      "decimal_odds": 8.162,
+      "american_odds": 716,
+      "implied_prob": 0.123,
+      "payout": 143.24,
+      "payout_boosted": 153.98,
+      "ev": 17.62
+    }
+  ],
+
+  "exposure_report": {
+    "Inter Miami": {"count": 4, "pct": 0.40, "max_allowed": 0.50, "status": "PASS"},
+    "Carolina Hurricanes": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "Bayern Munich": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "LAFC": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "Pittsburgh Penguins": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "Utah Mammoth": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "LA Kings": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "Bayer Leverkusen": {"count": 5, "pct": 0.50, "max_allowed": 0.50, "status": "PASS"},
+    "Arizona Wildcats": {"count": 1, "pct": 0.10, "max_allowed": 0.30, "status": "PASS"},
+    "Florida Panthers": {"count": 1, "pct": 0.10, "max_allowed": 0.30, "status": "PASS"}
+  },
+
+  "survivability_report": {
+    "if_Inter_Miami_loses": {"survive": 6, "pct": 0.60, "status": "PASS"},
+    "if_Carolina_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_Bayern_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_LAFC_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_Pittsburgh_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_Utah_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_LA_Kings_loses": {"survive": 5, "pct": 0.50, "status": "PASS"},
+    "if_Leverkusen_loses": {"survive": 5, "pct": 0.50, "status": "PASS"}
+  }
+}
